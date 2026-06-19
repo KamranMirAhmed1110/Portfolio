@@ -16,7 +16,7 @@ export default function Experience() {
                 "AngularJS",
                 ".NET / .NET Core",
                 "SharePoint",
-                "REST",
+                "REST APIs",
             ]
         },
         {
